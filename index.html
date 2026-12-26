@@ -268,7 +268,7 @@ body {
 }());
 		</script>
 
-		<!-- Mobile web test build: cap the device pixel ratio (1.35 on touch/mobile screens, 2 elsewhere)
+		<!-- Mobile web test build: cap the device pixel ratio (1.0 on touch/mobile screens, 2 elsewhere)
 		     to cut GPU fill cost. The PWA service worker keeps the game installable / offline-capable;
 		     its cache name is versioned per build so a new export replaces the old cached files. -->
 		<script>
@@ -277,7 +277,7 @@ body {
 		const touch = (navigator.maxTouchPoints || 0) > 0 || 'ontouchstart' in window;
 		const coarse = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
 		const mobileUA = /iPhone|iPad|iPod|Android|Mobile/i.test(navigator.userAgent || '');
-		const MAX_DPR = (touch && (coarse || mobileUA)) ? 1.35 : 2;
+		const MAX_DPR = (touch && (coarse || mobileUA)) ? 1.0 : 2;
 		window.__nwMaxDpr = MAX_DPR;
 		const realDpr = window.devicePixelRatio || 1;
 		if (realDpr > MAX_DPR) {
@@ -288,7 +288,7 @@ body {
 		</script>
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":7327764,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":"index.service.worker.js"};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":7327812,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":"index.service.worker.js"};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
