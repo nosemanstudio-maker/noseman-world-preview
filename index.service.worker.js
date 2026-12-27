@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1798239384|3108567';
+const CACHE_VERSION = '1798374717|5250890';
 /** @type {string} */
 const CACHE_PREFIX = 'Noseman World-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
